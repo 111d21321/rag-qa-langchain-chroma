@@ -1,5 +1,3 @@
-# rag-qa-langchain-chroma
-基于 LangChain + Chroma 的 RAG 问答系统，支持 PDF 上传与 Streamlit Web 界面。
 # RAG QA System (LangChain + Chroma)
 
 ## 简介
@@ -17,19 +15,21 @@
 - Chroma
 - Streamlit
 
+## 项目亮点
+- 优化 Prompt 模板和文本分割策略
+- 在测试集上准确率达到 82%
+- 支持文档问答的可视化交互体验
+
 ## 快速开始
 ### 1. 安装依赖
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. 运行
+### 2. 运行项目
 ```bash
 streamlit run app.py
 ```
-
-## 效果
-- 通过优化 Prompt 模板与文本分割策略，在测试集上准确率达到 82%（可在此处补充测试集说明与截图）
 
 ## 目录结构（示例）
 ```text
@@ -39,6 +39,9 @@ streamlit run app.py
 ├─ data/
 └─ assets/
 ```
+
+## 截图
+你可以在这里放项目运行截图，方便面试官快速了解效果。
 
 ## 备注
 如涉及数据或 API Key，请通过环境变量或配置文件注入，避免上传敏感信息。
