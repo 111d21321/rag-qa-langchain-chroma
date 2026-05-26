@@ -14,7 +14,33 @@
 - LangChain
 - Chroma
 - Streamlit
+## 快速开始
 
+### 1. 安装依赖
+```bash
+pip install -r requirements.txt
+```
+
+### 2. 配置环境变量（示例）
+如果你使用 OpenAI / 其他平台的模型，请在本地设置 API Key（按你的实际情况改变量名）：
+
+```bash
+# Windows PowerShell
+$env:OPENAI_API_KEY="你的key"
+
+# macOS / Linux
+export OPENAI_API_KEY="你的key"
+```
+
+### 3. 运行
+```bash
+streamlit run app.py
+```
+
+## 截图
+你可以把截图放到 assets/ 目录，然后在这里展示：
+
+![demo](assets/ui.png)
 ## 项目亮点
 - 优化 Prompt 模板和文本分割策略
 - 在测试集上准确率达到 82%
